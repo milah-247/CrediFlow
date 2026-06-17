@@ -5,8 +5,9 @@
 CrediFlow connects small businesses holding unpaid invoices with investors looking to fund them — powered by Soroban smart contracts on the Stellar network. Businesses get fast liquidity by selling invoices at a discount; investors earn yield by purchasing them.
 
 ---
-## Screenshot
-
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fa4da461-6754-452a-89e8-747ffd7cf9ae" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ee1acf02-b261-45e7-b655-00b774088415" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/830a28b0-f393-4bb1-8711-e655227b47d4" />
 
 
 
