@@ -6,9 +6,12 @@ CrediFlow connects small businesses holding unpaid invoices with investors looki
 
 ---
 ## Screenshot
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/37450e10-6341-41ed-8c6b-872c12e4d858" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/25994a53-f3ba-4d72-ac0b-b538f24d686d" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fa22550f-39e5-4463-a736-d7cac74f11a8" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3d40ab40-f37f-44f3-9e2c-a432efd98e90" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/899446d3-98dd-4d25-872b-93054dcf20ff" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/af8a7204-6df1-4a53-8959-3583d52226f1" />
+
+
 
 
 
